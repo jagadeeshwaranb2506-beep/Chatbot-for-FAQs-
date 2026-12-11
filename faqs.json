@@ -1,0 +1,170 @@
+[
+  {
+    "id": "faq-01",
+    "category": "Orders & Tracking",
+    "question": "How can I track my order status?",
+    "answer": "You can track your order anytime from the 'My Orders' page using your Order ID and email address. Once your package ships, we also send an email and SMS with a live carrier tracking link.",
+    "tags": ["track", "order", "status", "shipment", "tracking number", "where is my package", "parcel", "track parcel"]
+  },
+  {
+    "id": "faq-02",
+    "category": "Orders & Tracking",
+    "question": "Can I modify or cancel my order after placing it?",
+    "answer": "Yes, orders can be modified or canceled within 1 hour of placement before they enter fulfillment. Go to 'My Orders', select the order, and choose 'Modify' or 'Cancel Order'. After dispatch, you can return the item once delivered.",
+    "tags": ["cancel", "modify", "change order", "edit order", "stop shipment"]
+  },
+  {
+    "id": "faq-03",
+    "category": "Orders & Tracking",
+    "question": "What should I do if an item is missing from my package?",
+    "answer": "Sometimes items in the same order ship separately from different warehouses. Check your shipping confirmation email for multiple tracking numbers. If all packages arrived and an item is still missing, contact support within 48 hours with your Order ID.",
+    "tags": ["missing item", "incomplete order", "not in box", "partial delivery"]
+  },
+  {
+    "id": "faq-04",
+    "category": "Shipping & Delivery",
+    "question": "How long does standard and express shipping take?",
+    "answer": "Standard shipping takes 3 to 5 business days, while Express shipping delivers within 1 to 2 business days. Remote locations may require 1 to 2 extra business days.",
+    "tags": ["shipping time", "delivery time", "how many days", "express", "standard", "fast delivery"]
+  },
+  {
+    "id": "faq-05",
+    "category": "Shipping & Delivery",
+    "question": "Do you offer free shipping?",
+    "answer": "Yes! Orders over $50 qualify for free standard shipping. Orders below $50 have a flat $5.99 shipping fee.",
+    "tags": ["free shipping", "delivery fee", "shipping cost", "charges"]
+  },
+  {
+    "id": "faq-06",
+    "category": "Shipping & Delivery",
+    "question": "Do you ship internationally?",
+    "answer": "Yes, we ship to over 40 countries worldwide. International shipping rates and estimated customs duties are calculated automatically at checkout based on your destination.",
+    "tags": ["international", "worldwide", "abroad", "overseas", "country", "customs", "deliver", "delivery"]
+  },
+  {
+    "id": "faq-07",
+    "category": "Returns & Refunds",
+    "question": "What is your return and exchange policy?",
+    "answer": "We offer a 30-day hassle-free return and exchange policy from the date of delivery. Items must be unused, in original packaging, and include all accessories and tags.",
+    "tags": ["return policy", "exchange", "send back", "30 days", "replace item"]
+  },
+  {
+    "id": "faq-08",
+    "category": "Returns & Refunds",
+    "question": "How long does it take to receive my refund?",
+    "answer": "Once your returned item arrives at our warehouse and passes inspection, refunds are processed within 2 business days. Depending on your bank or card issuer, it takes 3 to 7 business days to appear in your account.",
+    "tags": ["refund time", "money back", "how long refund", "reimbursement"]
+  },
+  {
+    "id": "faq-09",
+    "category": "Returns & Refunds",
+    "question": "How do I return a damaged or defective product?",
+    "answer": "If you received a damaged or defective item, open 'My Orders', select 'Report Issue', and upload a photo within 7 days of delivery. We will provide a prepaid return label and ship a free replacement immediately.",
+    "tags": ["damaged", "broken", "defective", "faulty", "not working", "replacement"]
+  },
+  {
+    "id": "faq-10",
+    "category": "Payments & Billing",
+    "question": "What payment methods do you accept?",
+    "answer": "We accept Visa, Mastercard, American Express, PayPal, Apple Pay, Google Pay, UPI, and major debit cards. All transactions are encrypted via PCI-DSS compliant payment gateways.",
+    "tags": ["payment methods", "credit card", "debit card", "paypal", "upi", "pay"]
+  },
+  {
+    "id": "faq-11",
+    "category": "Payments & Billing",
+    "question": "Why was my payment declined or failed?",
+    "answer": "Payments usually fail due to incorrect billing ZIP/CVV, insufficient funds, expired cards, or bank fraud blocks on international/online transactions. Verify your details or try an alternate payment method.",
+    "tags": ["payment failed", "declined", "card rejected", "transaction error", "credit card", "debit card"]
+  },
+  {
+    "id": "faq-12",
+    "category": "Payments & Billing",
+    "question": "How can I apply a promo code or discount coupon?",
+    "answer": "Enter your promo code in the 'Discount / Promo Code' box on the checkout summary page and click 'Apply' before completing payment. Only one promotional code can be applied per order.",
+    "tags": ["promo code", "coupon", "discount", "voucher", "offer"]
+  },
+  {
+    "id": "faq-13",
+    "category": "Payments & Billing",
+    "question": "Where can I download my invoice or tax receipt?",
+    "answer": "You can download a PDF invoice from 'My Orders' by selecting the order and clicking 'Download Invoice'. An itemized receipt is also attached to your order confirmation email.",
+    "tags": ["invoice", "receipt", "bill", "tax document", "pdf"]
+  },
+  {
+    "id": "faq-14",
+    "category": "Account & Security",
+    "question": "How do I reset my forgotten password?",
+    "answer": "Click 'Forgot Password' on the login screen, enter your registered email address, and follow the password reset link sent to your inbox. The link remains valid for 30 minutes.",
+    "tags": ["reset password", "forgot password", "cannot login", "locked out"]
+  },
+  {
+    "id": "faq-15",
+    "category": "Account & Security",
+    "question": "How can I enable two-factor authentication (2FA)?",
+    "answer": "Go to Account Settings > Security > Two-Factor Authentication and choose either an authenticator app (TOTP) or SMS verification to protect your account.",
+    "tags": ["2fa", "two factor", "security", "authenticator", "otp"]
+  },
+  {
+    "id": "faq-16",
+    "category": "Account & Security",
+    "question": "How do I delete my account and personal data?",
+    "answer": "You can request permanent account deletion under Account Settings > Privacy > Delete Account. Once confirmed, personal data is erased within 14 days except records required by tax law.",
+    "tags": ["delete account", "remove account", "privacy", "gdpr", "erase data"]
+  },
+  {
+    "id": "faq-17",
+    "category": "Warranty & Tech Support",
+    "question": "What is covered under the product warranty?",
+    "answer": "All NovaShop electronics include a 1-year manufacturer warranty covering hardware defects and internal component failures under normal use. Accidental physical or liquid damage is not covered unless you purchased NovaCare+.",
+    "tags": ["warranty", "guarantee", "hardware defect", "coverage"]
+  },
+  {
+    "id": "faq-18",
+    "category": "Warranty & Tech Support",
+    "question": "How do I claim warranty service for a device?",
+    "answer": "Visit the Warranty Portal, enter your device serial number and proof of purchase, and describe the issue. Approved claims receive a prepaid repair label or replacement unit within 3 to 5 business days.",
+    "tags": ["claim warranty", "repair", "service center", "serial number"]
+  },
+  {
+    "id": "faq-19",
+    "category": "Warranty & Tech Support",
+    "question": "How do I update my smart device firmware?",
+    "answer": "Open the NovaShop Companion App, select your device, go to Device Settings > Firmware Update, and keep the device charged above 30% while the update installs.",
+    "tags": ["firmware", "software update", "device update", "companion app"]
+  },
+  {
+    "id": "faq-20",
+    "category": "Warranty & Tech Support",
+    "question": "Why won't my device connect to Wi-Fi or Bluetooth?",
+    "answer": "Ensure your device is in pairing mode, toggle Bluetooth/Wi-Fi off and back on, and check that you are using a 2.4 GHz Wi-Fi band if required by your model. Performing a 10-second reset often resolves pairing issues.",
+    "tags": ["wifi", "bluetooth", "pairing", "connection issue", "cannot connect"]
+  },
+  {
+    "id": "faq-21",
+    "category": "Customer Support",
+    "question": "What are your customer support working hours?",
+    "answer": "Live chat and email support are available 24/7. Phone support operates Monday through Saturday from 8:00 AM to 8:00 PM EST.",
+    "tags": ["support hours", "contact", "phone", "live chat", "working hours", "customer care"]
+  },
+  {
+    "id": "faq-22",
+    "category": "Customer Support",
+    "question": "How can I speak with a human support agent?",
+    "answer": "Type 'agent' or click 'Contact Human Support' in the Help Center, or call our toll-free helpline at +1-800-555-0199 with your Order ID ready.",
+    "tags": ["human agent", "talk to person", "representative", "escalate", "customer service", "phone number", "helpline", "toll free"]
+  },
+  {
+    "id": "faq-23",
+    "category": "Orders & Tracking",
+    "question": "Can I change my delivery address after ordering?",
+    "answer": "You can update the shipping address within 1 hour of checkout from 'My Orders'. If the carrier has already picked up the parcel, contact our support team to request a carrier reroute.",
+    "tags": ["change address", "delivery address", "shipping address", "wrong address"]
+  },
+  {
+    "id": "faq-24",
+    "category": "Payments & Billing",
+    "question": "Do you offer Cash on Delivery or Pay Later options?",
+    "answer": "Yes, Cash on Delivery (COD) is available for eligible orders under $300 in select regions, and 'Buy Now, Pay Later' installments are supported at checkout via Klarna and PayPal Pay in 4.",
+    "tags": ["cash on delivery", "cod", "installments", "emi", "pay later", "klarna"]
+  }
+]

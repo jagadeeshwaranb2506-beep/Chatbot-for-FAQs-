@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NovaBot — FAQ Chatbot | CodeAlpha AI Task 2</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}" />
+</head>
+<body>
+  <div class="app-layout">
+    <!-- Knowledge Base Sidebar -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div>
+          <span class="badge">CodeAlpha AI • Task 2</span>
+          <h2>FAQ Knowledge Base</h2>
+        </div>
+        <span id="faq-count-pill" class="count-pill">0 FAQs</span>
+      </div>
+
+      <div class="sidebar-controls">
+        <input
+          id="faq-search"
+          type="search"
+          placeholder="Search FAQ topics..."
+          aria-label="Search FAQs"
+        />
+        <select id="category-filter" aria-label="Filter by category">
+          <option value="all">All Categories</option>
+        </select>
+      </div>
+
+      <div id="faq-list" class="faq-list"></div>
+
+      <details class="add-faq-box">
+        <summary>+ Add Custom FAQ</summary>
+        <form id="add-faq-form" class="add-faq-form">
+          <input id="new-category" type="text" placeholder="Category (e.g., Warranty)" value="Custom" />
+          <input id="new-question" type="text" placeholder="FAQ Question *" required />
+          <textarea id="new-answer" rows="3" placeholder="FAQ Answer *" required></textarea>
+          <input id="new-tags" type="text" placeholder="Keywords (comma-separated)" />
+          <button type="submit" class="primary-btn small-btn">Save &amp; Re-index</button>
+          <p id="add-faq-status" class="form-status hidden"></p>
+        </form>
+      </details>
+    </aside>
+
+    <!-- Chat Workspace -->
+    <main class="chat-panel">
+      <header class="chat-header">
+        <div class="bot-identity">
+          <div class="bot-avatar" aria-hidden="true">🤖</div>
+          <div>
+            <h1>NovaBot FAQ Assistant</h1>
+            <p class="bot-subtitle">NLTK Preprocessing + TF-IDF Cosine Similarity</p>
+          </div>
+        </div>
+
+        <div class="header-actions">
+          <label class="toggle-chip" title="Display matched FAQ confidence and NLTK tokens">
+            <input id="nlp-details-toggle" type="checkbox" checked />
+            <span>NLP Details</span>
+          </label>
+          <button id="reset-chat-btn" class="ghost-btn" type="button">Clear Chat</button>
+          <button id="theme-toggle" class="icon-btn" type="button" title="Toggle dark/light theme" aria-label="Toggle theme">
+            <span id="theme-icon">🌙</span>
+          </button>
+        </div>
+      </header>
+
+      <section id="chat-messages" class="chat-messages" aria-live="polite"></section>
+
+      <footer class="chat-composer">
+        <div class="quick-prompts" aria-label="Sample questions">
+          <button class="chip-btn" type="button" data-q="How can I track my order?">Track order</button>
+          <button class="chip-btn" type="button" data-q="How long does a refund take?">Refund timeline</button>
+          <button class="chip-btn" type="button" data-q="Do you offer free shipping?">Free shipping</button>
+          <button class="chip-btn" type="button" data-q="My device won't connect to Wi-Fi">Wi-Fi help</button>
+          <button class="chip-btn" type="button" data-q="I forgot my password">Reset password</button>
+        </div>
+
+        <form id="chat-form" class="composer-row">
+          <input
+            id="chat-input"
+            type="text"
+            placeholder="Ask a question (e.g., How do I return a damaged item?)..."
+            autocomplete="off"
+            aria-label="Ask a question"
+          />
+          <button id="send-btn" class="primary-btn" type="submit">Send</button>
+        </form>
+      </footer>
+    </main>
+  </div>
+
+  <script src="{{ url_for('static', filename='app.js') }}"></script>
+</body>
+</html>
